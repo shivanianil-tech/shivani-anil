@@ -1,0 +1,6 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S03,temp_c,2025-03-12 03:40,2025-04-08 09:50,Physical range violation,exclude,2 readings outside screening range -50 to 60.
+S05,rh_pct,2025-03-07 12:10,2025-03-11 00:00,Physical range violation,exclude,451 readings outside screening range 0 to 100.
+S06,timestamp_utc,2025-03-24 10:10,2025-03-24 16:00,Conflicting duplicate timestamps,exclude,72 records at 36 timestamps contain differing values; resolve against logger records.
+S08,all,2025-04-05 00:00,2025-04-05 23:50,Exact duplicate records,correct,144 exact duplicate rows; retain one copy of each.
+S08,timestamp_utc,2025-03-16 13:50,2025-03-18 01:40,Missing time interval,keep,2150-minute gap; no observations exist to recover.

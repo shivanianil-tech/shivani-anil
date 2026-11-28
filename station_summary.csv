@@ -1,0 +1,9 @@
+station_id,records,missing_values,duplicate_timestamps,invalid_timestamps,gaps_over_10min
+S01,6048,0,0,0,0
+S02,6048,0,0,0,0
+S03,6048,0,0,0,0
+S04,6048,0,0,0,0
+S05,6048,0,0,0,0
+S06,6048,0,36,0,0
+S07,6048,0,0,0,0
+S08,5978,0,144,0,1

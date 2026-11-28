@@ -1,0 +1,9 @@
+station_id,gps_records,valid_rmc,invalid_rmc,valid_gga,invalid_gga,mean_clock_offset_seconds,median_position_error_m,max_position_error_m
+S01,1008,0,1008,166,0,,,
+S02,1008,0,1008,166,0,,,
+S03,1008,0,1008,166,0,,,
+S04,1008,0,1008,164,0,,,
+S05,1008,0,1008,164,0,,,
+S06,1008,0,1008,168,0,,,
+S07,1008,0,1008,164,0,,,
+S08,972,0,972,160,0,,,

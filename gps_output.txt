@@ -1,0 +1,96 @@
+=================================================================
+          AERON GPS VALIDATION REPORT
+=================================================================
+
+STATION: S01
+---------------------------------------------
+GPS RMC records: 1008
+Valid RMC: 0
+Invalid RMC: 1008
+Valid GGA: 166
+Invalid GGA: 0
+Mean logger clock offset (seconds): None
+Median GPS position difference (metres): None
+Maximum GPS position difference (metres): None
+
+STATION: S02
+---------------------------------------------
+GPS RMC records: 1008
+Valid RMC: 0
+Invalid RMC: 1008
+Valid GGA: 166
+Invalid GGA: 0
+Mean logger clock offset (seconds): None
+Median GPS position difference (metres): None
+Maximum GPS position difference (metres): None
+
+STATION: S03
+---------------------------------------------
+GPS RMC records: 1008
+Valid RMC: 0
+Invalid RMC: 1008
+Valid GGA: 166
+Invalid GGA: 0
+Mean logger clock offset (seconds): None
+Median GPS position difference (metres): None
+Maximum GPS position difference (metres): None
+
+STATION: S04
+---------------------------------------------
+GPS RMC records: 1008
+Valid RMC: 0
+Invalid RMC: 1008
+Valid GGA: 164
+Invalid GGA: 0
+Mean logger clock offset (seconds): None
+Median GPS position difference (metres): None
+Maximum GPS position difference (metres): None
+
+STATION: S05
+---------------------------------------------
+GPS RMC records: 1008
+Valid RMC: 0
+Invalid RMC: 1008
+Valid GGA: 164
+Invalid GGA: 0
+Mean logger clock offset (seconds): None
+Median GPS position difference (metres): None
+Maximum GPS position difference (metres): None
+
+STATION: S06
+---------------------------------------------
+GPS RMC records: 1008
+Valid RMC: 0
+Invalid RMC: 1008
+Valid GGA: 168
+Invalid GGA: 0
+Mean logger clock offset (seconds): None
+Median GPS position difference (metres): None
+Maximum GPS position difference (metres): None
+
+STATION: S07
+---------------------------------------------
+GPS RMC records: 1008
+Valid RMC: 0
+Invalid RMC: 1008
+Valid GGA: 164
+Invalid GGA: 0
+Mean logger clock offset (seconds): None
+Median GPS position difference (metres): None
+Maximum GPS position difference (metres): None
+
+STATION: S08
+---------------------------------------------
+GPS RMC records: 972
+Valid RMC: 0
+Invalid RMC: 972
+Valid GGA: 160
+Invalid GGA: 0
+Mean logger clock offset (seconds): None
+Median GPS position difference (metres): None
+Maximum GPS position difference (metres): None
+
+=================================================================
+GPS ANALYSIS COMPLETED
+Results saved in gps_summary.csv
+=================================================================
